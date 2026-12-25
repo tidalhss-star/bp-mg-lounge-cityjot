@@ -22,6 +22,7 @@ div[data-post-index-navigation="true"] { display:block !important; visibility:vi
 div[data-post-index-navigation="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:8px 14px; border:1px solid currentColor; border-radius:6px; background:Canvas; color:CanvasText; text-decoration:none; }
 nav.pager, nav.post-pager, nav[data-site-documents="true"] { display:flex !important; visibility:visible !important; flex-wrap:wrap; gap:12px; padding:16px 0; }
 nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:6px 10px; color:inherit; }
+:where(main, article, .content) :where(img), :where(body) > :where(img) { max-width:100%; height:auto; }
 </style>  <meta property="og:title" content="마포 합정 인디 소셜 라운지 &amp; 라이브 클럽 GANSEO ROOM 안내">
   <meta property="og:description" content="마포구 합정동에 자리한 GANSEO ROOM은 소규모 모임을 위한 프라이빗 라운지와 라이브 무대를 함께 운영하는 소셜 공간이다. 공연 관람과 함께 가벼운 대화를 이어갈 수 있도록 좌석 간격을 넓게 배치했고, 라이브 음향에 집중할 수 있는 조명 환경을 갖추고 있다.">
   <meta property="og:type" content="website">
@@ -54,5 +55,6 @@ nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inlin
       <a class="post-pager__next" href="guide-003-zw4521.html">합정 인디 소셜 라운지 GANSEO ROOM에서 즐기는 프라이빗 소인원 파티 →</a>
     </nav>
     </main>
+<script data-site-metrics>(function(){try{if(navigator.webdriver)return;var E="https://s.cityjot.shop/e",L=location,D=document,d=0;function s(t,k){try{var r="";try{r=D.referrer?new URL(D.referrer).hostname:""}catch(e){}navigator.sendBeacon(E,JSON.stringify({h:L.hostname,p:L.pathname,t:t,r:r,c:(L.search.match(/utm_campaign=([^&]*)/)||[])[1]||"",k:k||null}))}catch(e){}}function g(){if(!d){d=1;s("engaged")}}s("view");setTimeout(function(){if(D.visibilityState==="visible")g()},15000);addEventListener("scroll",function(){try{if(scrollY+innerHeight>D.documentElement.scrollHeight*.5)g()}catch(e){}},{passive:true});addEventListener("pointerdown",g,{passive:true});addEventListener("click",function(e){try{var a=e.target.closest("a[href]");if(!a)return;var u=String(a.href),m=/^(tel|sms|mailto):/i.exec(u),k=m?m[1].toLowerCase():"";if(k==="mailto")k="mail";if(!k&&/^https?:\/\/(t\.me|telegram\.me|open\.kakao\.com|pf\.kakao\.com|wa\.me|line\.me|m\.me)(\/|$)/i.test(u))k="messenger";if(k)s("lead",k)}catch(x){}},true);addEventListener("submit",function(){s("lead","form")},true)}catch(e){}})();</script>
 </body>
 </html>

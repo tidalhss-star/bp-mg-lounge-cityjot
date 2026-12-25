@@ -21,6 +21,7 @@ div[data-post-index-navigation="true"] { display:block !important; visibility:vi
 div[data-post-index-navigation="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:8px 14px; border:1px solid currentColor; border-radius:6px; background:Canvas; color:CanvasText; text-decoration:none; }
 nav.pager, nav.post-pager, nav[data-site-documents="true"] { display:flex !important; visibility:visible !important; flex-wrap:wrap; gap:12px; padding:16px 0; }
 nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:6px 10px; color:inherit; }
+:where(main, article, .content) :where(img), :where(body) > :where(img) { max-width:100%; height:auto; }
 </style>  <meta property="og:title" content="마포 합정 룸 라운지, 표면 가격에 속으면 네 돈이 사라진다">
   <meta property="og:description" content="권리금 2억 받고 나간 가게의 장부를 본 적이 있느냐? 손님은 &quot;여기 왜 이렇게 비싸&quot;라고 하지만, 정작 그 안에서 인건비가 몇 퍼센트 까이는지, 룸당 렌탈 비용이 하루에 얼마인지 아는 운영자는 손에 꼽는다. 같은 마포·합정권이라도 룸 단위 라운지의 원가 구조는 천차만별이다.">
   <meta property="og:type" content="website">
@@ -53,5 +54,6 @@ nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inlin
       <a class="post-pager__next" href="major_compare-003-nej2p4.html">홍대 뒷골목 원가표 훔쳐본 형님이 알려주는 생존의 민낯 →</a>
     </nav>
     </main>
+<script data-site-metrics>(function(){try{if(navigator.webdriver)return;var E="https://s.cityjot.shop/e",L=location,D=document,d=0;function s(t,k){try{var r="";try{r=D.referrer?new URL(D.referrer).hostname:""}catch(e){}navigator.sendBeacon(E,JSON.stringify({h:L.hostname,p:L.pathname,t:t,r:r,c:(L.search.match(/utm_campaign=([^&]*)/)||[])[1]||"",k:k||null}))}catch(e){}}function g(){if(!d){d=1;s("engaged")}}s("view");setTimeout(function(){if(D.visibilityState==="visible")g()},15000);addEventListener("scroll",function(){try{if(scrollY+innerHeight>D.documentElement.scrollHeight*.5)g()}catch(e){}},{passive:true});addEventListener("pointerdown",g,{passive:true});addEventListener("click",function(e){try{var a=e.target.closest("a[href]");if(!a)return;var u=String(a.href),m=/^(tel|sms|mailto):/i.exec(u),k=m?m[1].toLowerCase():"";if(k==="mailto")k="mail";if(!k&&/^https?:\/\/(t\.me|telegram\.me|open\.kakao\.com|pf\.kakao\.com|wa\.me|line\.me|m\.me)(\/|$)/i.test(u))k="messenger";if(k)s("lead",k)}catch(x){}},true);addEventListener("submit",function(){s("lead","form")},true)}catch(e){}})();</script>
 </body>
 </html>
